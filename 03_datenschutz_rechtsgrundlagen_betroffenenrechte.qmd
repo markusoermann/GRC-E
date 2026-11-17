@@ -15,6 +15,7 @@ author:
 semester: "WS 26/27"
 course: "Governance, Risk, Compliance & Ethics – Teil 2"
 version: "1.0"
+faculty: "Fakultät Informatik und Wirtschaftsinformatik"
 
 # --- Ausgabe-Formate ---
 format:
