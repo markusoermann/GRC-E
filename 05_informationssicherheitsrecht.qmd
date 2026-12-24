@@ -132,7 +132,7 @@ Der **Mindestumfang** der Risikomanagementmaßnahmen ist in [§ 30 Abs. 2 BSIG](
 
 ### Aufsicht und Sanktionen
 
-Die Aufsichtsintensität staffelt sich nebenfalls nach der Einrichtungsklasse: Bei besonders wichtigen Einrichtungen hat das BSI **anlasslose**, weitgehende Aufsichts- und Durchsetzungsbefugnisse ([§ 61 BSIG](https://www.gesetze-im-internet.de/bsig_2025/__61.html){target="_blank"}), bei wichtigen Einrichtungen greift es nur bei Hinweisen auf Verstöße ein ([§ 62 BSIG](https://www.gesetze-im-internet.de/bsig_2025/__62.html){target="_blank"}). 
+Die Aufsichtsintensität staffelt sich ebenfalls nach der Einrichtungsklasse: Bei besonders wichtigen Einrichtungen hat das BSI **anlasslose**, weitgehende Aufsichts- und Durchsetzungsbefugnisse ([§ 61 BSIG](https://www.gesetze-im-internet.de/bsig_2025/__61.html){target="_blank"}), bei wichtigen Einrichtungen greift es nur bei Hinweisen auf Verstöße ein ([§ 62 BSIG](https://www.gesetze-im-internet.de/bsig_2025/__62.html){target="_blank"}). 
 
 Bei den zentralen Verstößen reichen die Geldbußen für besonders wichtige Einrichtungen bis zu **10 Mio. Euro**, für wichtige Einrichtungen bis zu **7 Mio. Euro**. Bei mehr als 500 Mio. Euro Gesamtumsatz sind stattdessen bis zu **2 %** (besonders wichtig) beziehungsweise **1,4 %** (wichtig) des Gesamtumsatzes möglich ([§ 65 BSIG](https://www.gesetze-im-internet.de/bsig_2025/__65.html){target="_blank"}). Das ist ein bewusst an die DSGVO angelehntes, abschreckendes Sanktionsniveau.
 
