@@ -125,16 +125,18 @@ function classify() {
     reason.textContent = isKritis
       ? 'Betreiber kritischer Anlagen nach KRITIS-DachG sind stets besonders wichtige Einrichtungen.'
       : 'Schwelle erreicht: > 250 Beschäftigte oder > 50 Mio. € Umsatz und > 43 Mio. € Bilanzsumme (§ 28 Abs. 1 BSIG).';
-    baseDuties.concat(['Proaktiver Nachweis der Risikomanagementmaßnahmen (§ 39 BSIG)',
+    baseDuties.concat([isKritis
+        ? 'Proaktiver Nachweis der Maßnahmen für kritische Anlagen alle drei Jahre (§ 39 BSIG)'
+        : 'Audits und Nachweise auf Anordnung des BSI (§ 61 Abs. 1 und 3 BSIG)',
       'Anlasslose Aufsicht durch das BSI möglich (§ 61 BSIG)'])
       .forEach(d => { const li = document.createElement('li'); li.textContent = d; duties.appendChild(li); });
-    legal.textContent = '§ 28 Abs. 1 BSIG · Geschäftsleiterhaftung § 38 BSIG · Bußgeld bis 10 Mio. € / 2 % (§ 65 BSIG)';
+    legal.textContent = '§ 28 Abs. 1 BSIG · Geschäftsleiterhaftung § 38 BSIG · Bußgeld bis 10 Mio. €, über 500 Mio. € Umsatz bis 2 % (§ 65 BSIG)';
   } else if (weSize) {
     box.className = 'result we';
     badge.textContent = '🟠 Wichtige Einrichtung';
     reason.textContent = 'Schwelle erreicht: > 50 Beschäftigte und > 10 Mio. € Umsatz und Bilanzsumme (§ 28 Abs. 2 BSIG). Aufsicht durch das BSI nur bei Hinweisen auf Verstöße.';
     baseDuties.forEach(d => { const li = document.createElement('li'); li.textContent = d; duties.appendChild(li); });
-    legal.textContent = '§ 28 Abs. 2 BSIG · Aufsicht anlassbezogen § 62 BSIG · Bußgeld bis 7 Mio. € / 1,4 % (§ 65 BSIG)';
+    legal.textContent = '§ 28 Abs. 2 BSIG · Aufsicht anlassbezogen § 62 BSIG · Bußgeld bis 7 Mio. €, über 500 Mio. € Umsatz bis 1,4 % (§ 65 BSIG)';
   } else {
     box.className = 'result no';
     badge.textContent = '✅ Voraussichtlich nicht erfasst';
